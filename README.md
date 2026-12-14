@@ -94,13 +94,13 @@ Main tables:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/vmchokshi/Student-analysis-system.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd YOUR-REPOSITORY
+cd Student-analysis-system.git
 ```
 
 ### Step 2: Install Dependencies
