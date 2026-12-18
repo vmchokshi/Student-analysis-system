@@ -126,7 +126,7 @@ Do not upload your actual database password or other private credentials to GitH
 ### Step 4: Run the Application
 
 ```bash
-python student_analysis_gui_v10.py
+python student_analysis.py
 ```
 
 ## CSV Import Format
